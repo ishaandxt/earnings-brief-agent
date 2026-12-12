@@ -110,9 +110,29 @@ When information cannot be verified, the agent is instructed to communicate unce
 - Introduce automated evaluation and regression testing
 - Improve technical analysis integration
 
-## Project Demonstration
 
-Project screenshots, sample earnings briefs, and demonstration materials will be included in this repository.
+## Project Resources
+
+| Resource | Link |
+|---|---|
+| Live Agent | [Launch Agent](demo.md) |
+| Project Presentation | [View Presentation](docs/project-presentation.pdf) |
+| Agent Instructions | [View Prompts](prompts/agent-instructions.md) |
+| Screenshots | [View Screenshots](screenshots/) |
+| NVIDIA Example | [NVDA](examples/NVDA.md) |
+| Apple Example | [AAPL](examples/AAPL.md) |
+| Microsoft Example | [MSFT](examples/MSFT.md) |
+
+## Application Preview
+
+### Agent Interface
+
+![Agent Interface](screenshots/agent-home.png)
+
+### Sample Earnings Brief
+
+![Sample Output](screenshots/sample-output.png)
+
 
 ## Skills Demonstrated
 
